@@ -1,0 +1,1 @@
+More Snow Forge 1.12.2 source project. GitHub Actions workflow builds the JAR. Upload the CONTENTS of this folder to the root of your GitHub repository, preserving .github/workflows/build.yml.
