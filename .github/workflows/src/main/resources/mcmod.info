@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "moresnow",
+    "name": "More Snow",
+    "description": "Snow accumulates in layers during snowfall.",
+    "version": "1.12.2-1.0.0",
+    "mcversion": "1.12.2",
+    "authorList": ["Maks"],
+    "dependencies": []
+  }
+]
